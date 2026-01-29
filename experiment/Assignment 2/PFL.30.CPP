@@ -1,0 +1,8 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+	cout<<"count...."<<endl<<"...1"<<endl<<"....2"<<endl<<".....3"<<endl;
+	
+	return 0;
+}
